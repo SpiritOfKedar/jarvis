@@ -1,0 +1,17 @@
+# Multimodal Computer Use Agent - Dependencies
+# Python 3.10+ required
+
+# Browser Automation (Async API)
+playwright==1.49.1
+
+# Dashboard UI
+streamlit==1.41.1
+
+# LLM Integration (OpenAI SDK)
+openai==1.58.1
+
+# Image Processing for Grid Overlay
+Pillow==11.1.0
+
+# Environment Variable Management
+python-dotenv==1.0.1
